@@ -5,6 +5,7 @@
   "main": "index.js",
   "scripts": {
     "tests": "playwright test tests/UsingAPIs.spec.js",
+    "practice": "node --test \"js-practice/**/*.test.js\"",
     "test": "playwright test --config=playwright.config1.js --workers=8 --grep=APP --project=chromium",
     "test:allure": "npm run allure:clean && playwright test --config=playwright.config1.js --workers=8 --grep=APP --project=chromium",
     "test:allure:all": "npm run allure:clean && playwright test --config=playwright.config1.js --workers=8 --project=chromium",
